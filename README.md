@@ -1,16 +1,29 @@
-![header](https://capsule-render.vercel.app/api?type=venom&color=gradient&height=300&section=header&text=I'm%20HyungSeok!&fontColor=black)
+![HyungSeok · Unity & .NET Developer](./assets/arcade-profile.png)
 
-<!--
-**HyungSeok1/HyungSeok1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m HyungSeok. I develop games in **Unity** and build Windows applications and services with **.NET**. I’m the **lead programmer on Lemy** at Team Leftova.
 
-Here are some ideas to get you started:
+## 🎮 Games & Arcade Machines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Lemy
+
+[![Lemy cover art — view the game on Steam](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4532840/5cad4e46dc37e975b82bee002d77aa3714277b92/header.jpg)](https://store.steampowered.com/app/4532840/Lemy/)
+
+A mouse-driven action adventure set in a weightless afterlife. Players guide Lemy through this world, fighting monsters as she pieces together her lost memories.
+
+[View Lemy on Steam ↗](https://store.steampowered.com/app/4532840/Lemy/)
+
+### 3D side-scrolling action game
+
+I developed a story-driven fighting game where players move through side-scrolling environments and battle opponents with 3D characters.
+
+### Arcade ticket exchange
+
+I developed the software for an arcade machine that exchanges collectible cards, coins, and chips for tickets. Players can earn bonus tickets by completing a set or meeting other reward conditions.
+
+## 🖥️ Control Systems & Digital Signage
+
+| Project | What I built |
+| --- | --- |
+| **Tunnel monitoring and control** | An integrated operator interface built with WPF and .NET for monitoring and controlling tunnel operations. |
+| **Controller data relay** | A .NET Windows service that relays data between hardware controllers and a database server. |
+| **Digital signage** | A display client for showing content on digital signs and its companion service. |
