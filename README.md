@@ -1,6 +1,6 @@
-![HyungSeok · Unity & .NET Developer](./assets/arcade-profile.png)
+![HyungSeok · Unity & .NET Developer and Writer](./assets/lemy-profile.webp)
 
-Hi, I’m HyungSeok. I develop games in **Unity** and build Windows applications and services with **.NET**. I’m the **lead programmer on Lemy** at Team Leftova.
+Hi, I’m HyungSeok, a developer and writer. I develop games in **Unity** and build Windows applications and services with **.NET**. I’m the **lead programmer on Lemy** at Team Leftova.
 
 ## 🎮 Games & Arcade Machines
 
